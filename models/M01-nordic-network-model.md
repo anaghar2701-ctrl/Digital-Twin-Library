@@ -2,7 +2,7 @@
 
 [← Use-case index](../README.md)
 
-RISE's Nordic network model represents the Nordic synchronous area for steady-state transmission studies. It includes 695 busbars and 19 high-voltage direct current (HVDC) links. The workbook records it as a high-voltage CGMES case (Models tab, row 5).
+RISE's Nordic network model represents the Nordic synchronous area for steady-state transmission studies. It includes 695 busbars and 19 high-voltage direct current (HVDC) links. 
 
 ## Access
 
