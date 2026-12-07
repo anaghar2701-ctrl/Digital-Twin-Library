@@ -1,5 +1,4 @@
 # M01 — Nordic network model
-
 ---
 Id: M01
 Name: Nordic network model
