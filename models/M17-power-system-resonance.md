@@ -1,27 +1,27 @@
 ---
-id: M17
-name: Power System Model for Resonance Studies
-type: model
-category: [power system and components]
-tool: PowerFactory
-version:
-format: Published model
-time_domain: [steady state, EMT]
-time_resolution:
-time_horizon:
-area: Synthetic Swedish power system
-voltage_levels: [HV, MV, LV]
-phases:
-datasets_needed:
-use_cases: ["1.2", "3.4"]
-access:
-licence:
-terms: Open, terms to check
-rts_format:
-rts_tested:
-validation:
-owner: Oscar Lennerhag
-source:
+Id: M17
+Name: Power System Model for Resonance Studies
+Type: model
+Category: [power system and components]
+Tool: PowerFactory
+Version:
+Format: Published model
+Time_domain: [steady state, EMT]
+Time_resolution:
+Time_horizon:
+Area: Synthetic Swedish power system
+Voltage_levels: [HV, MV, LV]
+Phases:
+Datasets_needed:
+Use_cases: ["1.2", "3.4"]
+Access:
+Licence:
+Terms: Open, terms to check
+Rts_format:
+Rts_tested:
+Validation:
+Owner: Oscar Lennerhag
+Source:
 ---
 
 # M17 — Power System Model for Resonance Studies
