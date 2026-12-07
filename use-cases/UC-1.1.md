@@ -1,14 +1,23 @@
 # UC 1.1 — Power flows, loading and capacity utilisation
 
-[← Model library](../README.md)
+[← Use-case index](../README.md)
 
-How do changes in generation, demand and electrification affect the grid? This use case looks at which lines and transformers may become overloaded, where congestion may occur and how much capacity remains for new connections.
+## Description
+
+This use case examines the effects of electricity generation, demand and electrification on transmission and distribution network operation.
+
+It focuses on power flows, loading of lines and transformers, network congestion and available capacity.
+
+## Time scales
+
+- Steady-state operation
+- Market and planning
 
 ## Models and tools
 
-| Resource | Role in UC 1.1 |
-|---|---|
-| [M01 · Nordic network model](../models/M01-nordic-network-model.md) |  Represents the Nordic transmission grid in a CGMES case, a format for exchanging grid models. |
-| [M03 · pandapower](../models/M03-pandapower.md) |  Calculates power flows and equipment loading using supplied network data. |
-| [M04 · PowerModels.jl](../models/M04-powermodels-jl.md) |  Supports optimization studies with network constraints. |
-
+| ID | Model / Tool | Role |
+|---|---|---|
+| [M01](../models/M01-nordic-network-model.md) | Nordic network model | High-voltage network representation for power-flow and capacity studies |
+| [M03](../models/M03-pandapower.md) | pandapower | Steady-state power-flow and equipment-loading calculations |
+| [M04](../models/M04-powermodels-jl.md) | PowerModels.jl | Power-flow and network optimization |
+| [M15](../models/M15-powerfactory-mv-distribution-network.md) | PowerFactory MV distribution network | Medium-voltage network representation for power-flow and capacity studies |

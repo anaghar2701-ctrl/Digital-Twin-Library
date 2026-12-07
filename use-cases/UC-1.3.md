@@ -4,6 +4,12 @@
 
 This use case assesses whether large loads such as data centres can connect within network limits, and whether flexibility or active network management could allow an earlier connection.
 
+## Time scales
+
+- RMS dynamics
+- Steady-state operation
+- Market and planning
+
 ## Models and tools
 
 | Resource | Role in UC 1.3 |

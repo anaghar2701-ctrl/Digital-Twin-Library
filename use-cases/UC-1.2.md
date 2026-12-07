@@ -2,14 +2,22 @@
 
 [← Use-case index](../README.md)
 
-This use case examines voltage variation, network losses, harmonics and unbalance in distribution networks.
+## Description
 
+This use case examines voltage variation, power quality and electrical losses in power networks.
+
+It covers voltage conditions, network losses, harmonics and voltage unbalance.
+
+## Time scales
+
+- Electromagnetic transients (EMT)
+- Steady-state operation
 
 ## Models and tools
 
-| Resource | Role in UC 1.2 |
-|---|---|
-| [M03 · pandapower](../models/M03-pandapower.md) | Steady-state voltage and loss analysis with suitable network data. |
-| [M15 · PowerFactory MV distribution network](../models/M15-powerfactory-mv-distribution-network.md) | A 20 kV distribution network for steady-state studies. |
-| [M17 · Power System Model for Resonance Studies](../models/M17-power-system-resonance.md) | A model for studying network resonances, with simplified downstream networks. |
-
+| ID | Model / Tool | Role |
+|---|---|---|
+| [M03](../models/M03-pandapower.md) | pandapower | Steady-state voltage, network-loss and unbalance analysis |
+| [M15](../models/M15-powerfactory-mv-distribution-network.md) | PowerFactory MV distribution network | Medium-voltage network representation for voltage and loss studies |
+| [M17](../models/M17-power-system-resonance.md) | Power System Model for Resonance Studies | Network resonance and electromagnetic transient analysis |
+| [M28](../models/M28-nordic-32.md) | Nordic 32 | Nordic-like 32-bus network model for steady-state and RMS studies |
