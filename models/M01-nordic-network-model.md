@@ -1,27 +1,27 @@
 ---
-id: M01
-name: Nordic network model
-type: model and data
-category: [power system and components]
-tool: PowerFactory
-version:
-format: CGMES case
-time_domain: [steady state]
-time_resolution:
-time_horizon:
-area: Nordic synchronous area
-voltage_levels: [HV]
-phases:
-datasets_needed:
-use_cases: ["1.1", "1.3", "3.1", "3.2", "5.1", "5.2"]
-access:
-licence:
-terms: Internal, terms to settle
-rts_format:
-rts_tested:
-validation:
-owner: RISE
-source:
+Id: M01
+Name: Nordic network model
+Type: model and data
+Category: [power system and components]
+Tool: PowerFactory
+Version:
+Format: CGMES case
+Time_domain: [steady state]
+Time_resolution:
+Time_horizon:
+Area: Nordic synchronous area
+Voltage_levels: [HV]
+Phases:
+Datasets_needed:
+Use_cases: ["1.1", "1.3", "3.1", "3.2", "5.1", "5.2"]
+Access:
+Licence:
+Terms: Internal, terms to settle
+Rts_format:
+Rts_tested:
+Validation:
+Owner: RISE
+Source:
 ---
 
 # M01 — Nordic network model
