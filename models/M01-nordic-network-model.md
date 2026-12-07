@@ -1,4 +1,3 @@
-# M01 — Nordic network model
 ---
 Id: M01
 Name: Nordic network model
@@ -25,6 +24,7 @@ Owner: RISE
 Source:
 ---
 
+# M01 — Nordic network model
 
 [← Use-case index](../README.md)
 
