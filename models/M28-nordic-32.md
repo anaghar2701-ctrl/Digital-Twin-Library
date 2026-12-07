@@ -1,27 +1,27 @@
 ---
-id: M28
-name: Nordic 32
-type: model
-category: [power system and components]
-tool: PSS/E, PowerFactory, CAPE/APA
-version:
-format: Published test system
-time_domain: [steady state, RMS]
-time_resolution:
-time_horizon:
-area: Nordic-like test system
-voltage_levels: [HV]
-phases:
-datasets_needed:
-use_cases: ["1.2", "3.1", "3.4"]
-access:
-licence:
-terms:
-rts_format:
-rts_tested:
-validation:
-owner: CIGRE and IEEE PES task forces
-source:
+Id: M28
+Name: Nordic 32
+Type: model
+Category: [power system and components]
+Tool: PSS/E, PowerFactory, CAPE/APA
+Version:
+Format: Published test system
+Time_domain: [steady state, RMS]
+Time_resolution:
+Time_horizon:
+Area: Nordic-like test system
+Voltage_levels: [HV]
+Phases:
+Datasets_needed:
+Use_cases: ["1.2", "3.1", "3.4"]
+Access:
+Licence:
+Terms:
+Rts_format:
+Rts_tested:
+Validation:
+Owner: CIGRE and IEEE PES task forces
+Source:
 ---
 
 # M28 — Nordic 32
