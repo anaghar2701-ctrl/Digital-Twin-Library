@@ -1,27 +1,27 @@
 ---
-id: M15
-name: PowerFactory MV distribution network
-type: model
-category: [power system and components]
-tool: PowerFactory
-version:
-format: PowerFactory
-time_domain: [steady state]
-time_resolution:
-time_horizon:
-area: Tübingen, Germany
-voltage_levels: [MV]
-phases:
-datasets_needed:
-use_cases: ["1.1", "1.2", "3.2", "4.1"]
-access:
-licence:
-terms:
-rts_format:
-rts_tested:
-validation:
-owner: DIgSILENT
-source:
+Id: M15
+Name: PowerFactory MV distribution network
+Type: model
+Category: [power system and components]
+Tool: PowerFactory
+Version:
+Format: PowerFactory
+Time_domain: [steady state]
+Time_resolution:
+Time_horizon:
+Area: Tübingen, Germany
+Voltage_levels: [MV]
+Phases:
+Datasets_needed:
+Use_cases: ["1.1", "1.2", "3.2", "4.1"]
+Access:
+Licence:
+Terms:
+Rts_format:
+Rts_tested:
+Validation:
+Owner: DIgSILENT
+Source:
 ---
 
 # M15 — PowerFactory MV distribution network
